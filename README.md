@@ -5,19 +5,21 @@
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-iamrochi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iamrochi)
-[![Email](https://img.shields.io/badge/Email-Escribime-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rmercado373@alumno.unlam.edu.ar)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Roc%C3%ADo%20Mercado-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roc%C3%ADo-ayel%C3%A9n-mercado)
+[![Email](https://img.shields.io/badge/Email-Escribime-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:merochiayelen@gmail.com)
 [![Open to work](https://img.shields.io/badge/OPEN%20TO%20WORK-2CB67D?style=for-the-badge&logo=checkmarx&logoColor=white)](#contacto)
 
 </div>
 
 ## Sobre mí
 
-Soy **desarrolladora Android y Kotlin Multiplatform**. Me gusta construir aplicaciones mantenibles, con arquitectura limpia, buenos tests y una experiencia de usuario cuidada.
+Soy **desarrolladora Android y Kotlin Multiplatform** de **Buenos Aires, Argentina**. Graduada de la **Tecnicatura en Desarrollo de Aplicaciones Móviles (UNLaM)**, me gusta construir aplicaciones mantenibles, con arquitectura limpia, buenos tests y una experiencia de usuario cuidada.
 
 - Desarrollo apps nativas con **Kotlin + Jetpack Compose** y soluciones multiplataforma con **Kotlin Multiplatform**.
-- Trabajo con **Clean Architecture, MVVM, inyección de dependencias y testing**.
+- Trabajo con **Clean Architecture, MVVM/MVI, inyección de dependencias y testing**.
 - Tengo experiencia real en **offline-first**, sincronización, autenticación JWT, geolocalización y generación de documentos.
 - Me interesa especialmente la intersección entre **producto, arquitectura y calidad de código**.
+- **Idiomas:** Español nativo · Inglés B2.
 - Estoy abierta a oportunidades, colaboraciones y proyectos desafiantes.
 
 ---
@@ -57,6 +59,7 @@ Soy **desarrolladora Android y Kotlin Multiplatform**. Me gusta construir aplica
       <h3>Mova</h3>
       <p><b>Tu celular. Tu control remoto.</b></p>
       <p>Control remoto adaptativo para Smart TVs. Detecta dispositivos en la red, identifica sus capacidades y adapta la interfaz: botones, puntero por movimiento, joystick y teclado del celular.</p>
+      <p><b>Estado:</b> en desarrollo activo</p>
       <p><code>Kotlin</code> · <code>Jetpack Compose</code> · <code>Material 3</code> · <code>Koin</code> · <code>Sensores</code></p>
       <p><a href="https://github.com/iamrochi/mova2"><b>Ver repositorio →</b></a></p>
     </td>
@@ -64,6 +67,7 @@ Soy **desarrolladora Android y Kotlin Multiplatform**. Me gusta construir aplica
       <h3>Ratonean2</h3>
       <p><b>Comercios y sucursales, en el mapa.</b></p>
       <p>App para descubrir comercios, sucursales y productos cercanos. Mapas, geolocalización, promociones, autenticación y gestión de catálogo.</p>
+      <p><b>Estado:</b> funcional, en pulido</p>
       <p><code>Kotlin</code> · <code>Compose</code> · <code>Google Maps</code> · <code>Koin</code> · <code>Clean Architecture</code></p>
       <p><a href="https://github.com/iamrochi/ratonean2"><b>Ver repositorio →</b></a></p>
     </td>
@@ -73,6 +77,7 @@ Soy **desarrolladora Android y Kotlin Multiplatform**. Me gusta construir aplica
       <h3>OrdenAI</h3>
       <p><b>Productividad sin fricción.</b></p>
       <p>App de planificación de tareas construida con Kotlin Multiplatform, pensada para compartir lógica y UI entre Android, iOS y desktop.</p>
+      <p><b>Estado:</b> MVP en progreso</p>
       <p><code>KMP</code> · <code>Compose Multiplatform</code> · <code>Ktor</code> · <code>SQLDelight</code> · <code>Koin</code></p>
       <p><a href="https://github.com/iamrochi/ordenAI"><b>Ver repositorio →</b></a></p>
     </td>
@@ -80,33 +85,32 @@ Soy **desarrolladora Android y Kotlin Multiplatform**. Me gusta construir aplica
       <h3>Watchlist Tracker</h3>
       <p><b>Tus películas, tus reseñas.</b></p>
       <p>App Android para registrar películas y reseñas con autenticación, puntuaciones y CRUD en tiempo real sobre Firebase.</p>
+      <p><b>Estado:</b> funcional</p>
       <p><code>Kotlin</code> · <code>Compose</code> · <code>Firebase Auth</code> · <code>Firestore</code> · <code>Koin</code></p>
       <p><a href="https://github.com/iamrochi/watchlist-tracker-android"><b>Ver repositorio →</b></a></p>
     </td>
   </tr>
 </table>
 
-### GlobalShop
-
-Challenge técnico de e-commerce multicatálogo: **Clean Architecture**, autenticación con Firebase, historial de compras persistido con **Room**, sesión con **DataStore**, networking con **Retrofit** e inyección con **Hilt**.
-
-`Kotlin` · `Jetpack Compose` · `Hilt` · `Room` · `Retrofit` · `DataStore` · `Firebase`
-
-> Repositorio privado. Disponible para revisión bajo solicitud.
-
 ---
 
 ## Experiencia en producción
 
-### Sayre — gestión de servicios en campo
+### Sayre Ascensores — gestión operativa en campo
 
-Aplicación multiplataforma (**Android + Desktop**) para gestionar tareas, visitas, fichajes, edificios y presupuestos. Arquitectura **offline-first** con caché local, sincronización en segundo plano, autenticación **JWT con refresh**, geolocalización obligatoria y generación automática de informes PDF.
+**Freelance · Abril 2026 – Actualidad**
 
-`Kotlin Multiplatform` · `Compose Multiplatform` · `SQLDelight` · `Ktor` · `Firebase` · `WorkManager`
+Aplicación multiplataforma (**Android + Desktop JVM**) y backend Ktor para digitalizar la operación de una empresa de mantenimiento e instalación de ascensores: edificios, visitas, presupuestos, órdenes de trabajo, remitos, informes PDF y fichajes.
 
-**Escala:** 674 commits · 563 archivos Kotlin · 43 archivos de test · pipeline de build para Windows.
+- **Offline-first:** caché local con SQLDelight, escritura optimista, cola de operaciones, deduplicación de IDs y sincronización en segundo plano con WorkManager.
+- **Seguridad y tiempo real:** JWT con refresh single-flight, RBAC granular, ETag/If-Match, WebSockets y notificaciones FCM.
+- **Dominio y entrega:** 7+ entidades, 43 permisos, PostgreSQL, Docker, MinIO y generación de informes PDF.
 
-> Proyecto profesional en equipo. Repositorio privado.
+`Kotlin Multiplatform` · `Compose Multiplatform` · `SQLDelight` · `Ktor` · `PostgreSQL` · `Docker` · `MinIO` · `Firebase` · `WorkManager`
+
+**Escala:** 674 commits · 563 archivos Kotlin · 43 archivos de test · 200+ tests · CI/CD con GitHub Actions.
+
+> Proyecto freelance para Sayre Ascensores. Repositorio privado.
 
 ---
 
@@ -127,7 +131,7 @@ Aplicación multiplataforma (**Android + Desktop**) para gestionar tareas, visit
 
 También trabajé en equipo en proyectos académicos y de impacto social:
 
-- **[Wirin](https://github.com/iamrochi/Wirin)** — Accesibilidad educativa para estudiantes con discapacidad visual.
+- **[Wirin](https://github.com/iamrochi/Wirin)** — Co-fundadora y desarrolladora. Accesibilidad educativa para estudiantes con discapacidad visual.
 - **[PawFinder](https://github.com/iamrochi/pawfinder)** — Adopción y búsqueda de mascotas.
 - **[HabitTracking](https://github.com/iamrochi/habitTracking)** — Seguimiento de hábitos con Kotlin y Jetpack Compose.
 
@@ -137,9 +141,10 @@ También trabajé en equipo en proyectos académicos y de impacto social:
 
 <div align="center">
 
-Estoy abierta a oportunidades en **Android / Kotlin Multiplatform**, en modalidad remota o híbrida.
+Estoy abierta a oportunidades en **Android / Kotlin Multiplatform**, en modalidad remota o híbrida. **Buenos Aires, Argentina · Inglés B2.**
 
-[![Email](https://img.shields.io/badge/rmercado373@alumno.unlam.edu.ar-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rmercado373@alumno.unlam.edu.ar)
+[![Email](https://img.shields.io/badge/merochiayelen@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:merochiayelen@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Roc%C3%ADo%20Mercado-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roc%C3%ADo-ayel%C3%A9n-mercado)
 [![GitHub](https://img.shields.io/badge/iamrochi-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iamrochi)
 
 </div>
